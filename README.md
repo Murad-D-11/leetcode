@@ -1,3 +1,4 @@
+<img width="900" height="1602" alt="image" src="https://github.com/user-attachments/assets/5bfac994-7d7d-462c-9e18-59e21ac0b04e" />
 <img width="1008" height="504" alt="изображение" src="https://github.com/user-attachments/assets/99dbdc95-ae91-4517-a79d-facbd10fb738" />
 
 # LeetCode Solutions
