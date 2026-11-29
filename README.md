@@ -1,4 +1,3 @@
-<img width="180" height="320" alt="image" src="https://github.com/user-attachments/assets/5bfac994-7d7d-462c-9e18-59e21ac0b04e" />
 <img width="1008" height="504" alt="изображение" src="https://github.com/user-attachments/assets/99dbdc95-ae91-4517-a79d-facbd10fb738" />
 
 # LeetCode Solutions
@@ -35,3 +34,6 @@ Working through LeetCode has taught me much more than individual algorithms. Som
 This repository reflects my progress as a programmer, and I expect both my coding style and problem-solving approach to continue evolving over time.
 
 LeetCode profile: https://leetcode.com/u/MuradWaterlooSWE/
+
+## Progress / Achievements
+<img width="180" height="320" alt="image" src="https://github.com/user-attachments/assets/5bfac994-7d7d-462c-9e18-59e21ac0b04e" />
