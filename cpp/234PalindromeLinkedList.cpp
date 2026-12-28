@@ -10,57 +10,18 @@
  */
 class Solution {
 public:
-    // uses the turtoise vs. the hare method
-    ListNode* splitList(ListNode* head) {
-        // handle single-node lists
-        if (head->next == nullptr) return nullptr;
-
-        ListNode* slow = head;
-        ListNode* fast = head;
-        ListNode* prev = nullptr;
-
-        // handle odd & even node lists
-        while (fast != nullptr && fast->next != nullptr) {
-            prev = slow;
-            slow = slow->next;
-            fast = fast->next->next;
-        }
-
-        // disconnect the first half from the second half
-        if (prev != nullptr) {
-            prev->next = nullptr;
-        }
-
-        // slow is the head of the second half
-        return slow;
-    }
-
-    // learned from #206 (Reverse Linked List) :)
-    ListNode* reverse(ListNode* curr) {
-        ListNode* prev = nullptr;
-
-        while (curr) {
-            ListNode* saved = curr->next; // saves the next element
-            curr->next = prev;
-            prev = curr;
-            curr = saved; // goes to the unlinked saved element
-        }
-
-        return prev;
+    bool traverseReverse(ListNode* mirror, ListNode*& node) {
+        if (!mirror) return true;
+        
+        if (!traverseReverse(mirror->next, node)) return false;
+        if (mirror->val != node->val) return false;
+        node = node->next;
+        
+        return true;
     }
 
     bool isPalindrome(ListNode* head) {
-        ListNode* head2 = reverse(splitList(head));
-        
-        while (head && head2) {
-            if (head->val != head2->val) {
-                return false;
-            }
-
-            head = head->next;
-            head2 = head2->next;
-        }
-
-        return true;
+        ListNode* node = head;
+        return traverseReverse(head, node);
     }
 };
