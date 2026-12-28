@@ -44,7 +44,7 @@ Working through LeetCode has taught me much more than individual algorithms. Som
 
 This repository reflects my progress as a programmer, and I expect both my coding style and problem-solving approach to continue evolving over time.
 
-LeetCode profile: https://leetcode.com/u/MuradWaterlooSWE/
+LeetCode profile: https://leetcode.com/u/MuradWaterlooSWE/ · [Statistics on my website](https://dashdamirovmurad.com/achievements.html#leetcode)
 
 ## Progress / Achievements
 <img width="180" height="320" alt="image" src="https://github.com/user-attachments/assets/5bfac994-7d7d-462c-9e18-59e21ac0b04e" />
